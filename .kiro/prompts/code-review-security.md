@@ -447,4 +447,8 @@ describe('Input Validation Security', () => {
 - Security training and awareness needs
 - Security tool and process improvements
 
+## Output Format
+
+Save a new file to `.kiro/code-reviews/security-[appropriate-name].md`
+
 This security-focused code review framework ensures comprehensive security validation and provides actionable recommendations for maintaining a strong security posture.
