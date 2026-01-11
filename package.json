@@ -25,7 +25,9 @@
   "files": [
     "bin",
     ".kiro",
-    "README.md"
+    "README.md",
+    "AGENTS.md",
+    "CLAUDE.md"
   ],
   "engines": {
     "node": ">=14.0.0"

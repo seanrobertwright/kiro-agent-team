@@ -22,6 +22,7 @@ function installKiroFiles() {
     const packagePath = path.dirname(require.resolve('../package.json'));
     const sourceDir = path.join(packagePath, '.kiro');
     const targetDir = path.join(process.cwd(), '.kiro');
+    const projectRoot = process.cwd();
 
     // Check if source directory exists
     if (!fs.existsSync(sourceDir)) {
@@ -48,6 +49,24 @@ function installKiroFiles() {
 
     console.log('✓ Successfully installed .kiro directory to your project!');
     console.log(`  Location: ${targetDir}`);
+
+    // Copy AGENTS.md and CLAUDE.md to project root
+    const rootFiles = ['AGENTS.md', 'CLAUDE.md'];
+    for (const file of rootFiles) {
+      const sourceFile = path.join(packagePath, file);
+      const targetFile = path.join(projectRoot, file);
+
+      if (fs.existsSync(sourceFile)) {
+        if (fs.existsSync(targetFile)) {
+          console.warn(`Warning: ${file} already exists in your project root.`);
+          console.warn(`  This will overwrite the existing file.`);
+        }
+        fs.copyFileSync(sourceFile, targetFile);
+        console.log(`✓ Copied: ${file} to project root`);
+      } else {
+        console.warn(`Warning: ${file} not found in package, skipping.`);
+      }
+    }
   } catch (error) {
     console.error('Error installing .kiro files:', error.message);
     process.exit(1);
@@ -87,7 +106,7 @@ Usage:
   npx kiro-agent-team <command>
 
 Commands:
-  install    Install .kiro directory to your project
+  install    Install .kiro directory, AGENTS.md, and CLAUDE.md to your project
 
 Examples:
   npx kiro-agent-team install
