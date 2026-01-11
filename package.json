@@ -1,0 +1,33 @@
+{
+  "name": "kiro-agent-team",
+  "version": "1.0.0",
+  "description": "A comprehensive AI agentic team for Kiro IDE and Kiro-CLI",
+  "main": "index.js",
+  "bin": {
+    "kiro-agent-team": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "kiro",
+    "ai",
+    "agent",
+    "ide",
+    "cli"
+  ],
+  "author": "Sean Wright",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/seanrobertwright/kiro-agent-team.git"
+  },
+  "files": [
+    "bin",
+    ".kiro",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
