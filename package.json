@@ -27,7 +27,8 @@
     ".kiro",
     "README.md",
     "AGENTS.md",
-    "CLAUDE.md"
+    "CLAUDE.md",
+    "CLAUDE-full.md"
   ],
   "engines": {
     "node": ">=14.0.0"

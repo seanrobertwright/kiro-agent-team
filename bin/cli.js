@@ -50,8 +50,8 @@ function installKiroFiles() {
     console.log('✓ Successfully installed .kiro directory to your project!');
     console.log(`  Location: ${targetDir}`);
 
-    // Copy AGENTS.md and CLAUDE.md to project root
-    const rootFiles = ['AGENTS.md', 'CLAUDE.md'];
+    // Copy AGENTS.md, CLAUDE.md, and CLAUDE-full.md to project root
+    const rootFiles = ['AGENTS.md', 'CLAUDE.md', 'CLAUDE-full.md'];
     for (const file of rootFiles) {
       const sourceFile = path.join(packagePath, file);
       const targetFile = path.join(projectRoot, file);
