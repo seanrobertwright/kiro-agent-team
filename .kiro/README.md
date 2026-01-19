@@ -46,7 +46,7 @@ Welcome to the most comprehensive development team system ever created for Kiro-
 
 | Agent | Expertise | Primary Prompts | Best For |
 |-------|-----------|----------------|----------|
-| **Project Manager** | Coordination & Planning | `@prime`, `@plan-feature`, `@create-prd` | Project setup, feature planning |
+| **Project Manager** | Coordination & Planning | `@prime`, `@plan-vibe`, `@create-prd`, `@plan-feature` | Project setup, feature planning |
 | **Backend Engineer** | Server Development | `@execute` | APIs, business logic, databases |
 | **Frontend Architect** | Client Development | `@execute` | UI, state management, UX |
 | **Database Specialist** | Data Management | `@execute` | Schema, migrations, optimization |
@@ -61,7 +61,7 @@ Welcome to the most comprehensive development team system ever created for Kiro-
 ### **Quality Gate System**
 Every development workflow includes 5 mandatory quality gates:
 
-1. **Planning Gate**: `@prime` + `@plan-feature` before implementation
+1. **Planning Gate**: `@prime` + `@plan-vibe` + `@create-prd` + `@plan-feature`
 2. **Implementation Gate**: `@execute` framework for all agents
 3. **Quality Gate**: `@code-review` before deployment
 4. **Documentation Gate**: `@execution-report` for major features
@@ -69,7 +69,18 @@ Every development workflow includes 5 mandatory quality gates:
 
 ### **Workflow Patterns**
 - **New Project Setup**: Context → Planning → Implementation → Quality → Documentation
-- **Feature Development**: Plan → Execute → Review → Report → Improve
+- **Feature Development (PIV Loop)**: The core 11-step process:
+  1. **Vibe & Brainstorm** (`@plan-vibe`)
+  2. **Define Requirements** (`@create-prd`)
+  3. **Plan Implementation** (`@plan-feature`),
+  4. **User Review** (GATE)
+  5. **Execute Plan** (`@execute`)
+  6. **Code Review** (`@code-review`)
+  7. **Fix Issues** (`@implement-fix`)
+  8. **Execution Report** (`@execution-report`)
+  9. **System Review** (`@system-review`)
+  10. **Implement System Changes** (`@implement-system-changes`)
+  11. **Commit & Log** (`@commit`)
 - **Bug Resolution**: Analyze (`@rca`) → Fix (`@implement-fix`) → Validate → Learn
 - **Project Evaluation**: Assess (`@code-review-hackathon`) → Document → Optimize
 
