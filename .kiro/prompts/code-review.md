@@ -111,3 +111,19 @@ If no issues found: "Code review passed. No technical issues detected."
 - Focus on real bugs, not style
 - Suggest fixes, don't just complain
 - Flag security issues as CRITICAL
+
+## Next Step Instruction
+> [!IMPORTANT]
+> **Review Outcome?**
+>
+> **IF ISSUES FOUND**:
+> Run the following command:
+> ```bash
+> @implement-fix [issue-id-or-description]
+> ```
+>
+> **IF PASSED**:
+> Run the following command:
+> ```bash
+> @execution-report
+> ```

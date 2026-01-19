@@ -226,3 +226,13 @@ gh issue close $ARGUMENTS --comment "Fixed and merged."
 - Follow project coding standards exactly
 - Ensure all validation passes before declaring complete
 - The commit message `Fixes #$ARGUMENTS` will link the commit to the GitHub issue
+
+## Next Step Instruction
+> [!IMPORTANT]
+> **Fix Implemented?**
+> You must verify the fix didn't break anything else.
+>
+> Run the following command:
+> ```bash
+> @code-review
+> ```

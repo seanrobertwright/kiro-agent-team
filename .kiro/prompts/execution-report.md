@@ -70,3 +70,13 @@ Based on this implementation, what should change for next time?
 - Plan command improvements: [suggestions]
 - Execute command improvements: [suggestions]
 - Steering document additions: [suggestions]
+
+## Next Step Instruction
+> [!IMPORTANT]
+> **Report Generated?**
+> Now analyze the process to find improvements.
+>
+> Run the following command:
+> ```bash
+> @system-review [path-to-plan] [path-to-this-report]
+> ```

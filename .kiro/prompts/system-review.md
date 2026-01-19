@@ -187,3 +187,13 @@ Based on analysis, recommend specific actions:
 - **Focus on patterns:** One-off issues aren't actionable. Look for repeated problems.
 - **Action-oriented:** Every finding should have a concrete asset update suggestion
 - **Suggest improvements:** Don't just analyze - actually suggest specific text to add to steering documents or commands
+
+## Next Step Instruction
+> [!IMPORTANT]
+> **Review Complete?**
+> Now YOU must implement the changes you just suggested.
+>
+> Run the following command:
+> ```bash
+> @implement-system-changes [path-to-this-review]
+> ```

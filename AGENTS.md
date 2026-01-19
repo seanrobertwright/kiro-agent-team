@@ -55,6 +55,7 @@ This project uses **progressive disclosure** to reduce context rot. Instead of l
 
 ### For Agents
 
+- **NEVER MAKE ASSUMPTIONS** - ask clarifying questions
 - Load core context from `CLAUDE.md` (always available)
 - Use `@context` prompt to load relevant modules for your specialty
 - Reference `.kiro/context/index.yaml` for keyword triggers

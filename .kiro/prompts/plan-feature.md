@@ -431,3 +431,16 @@ After creating the Plan, provide:
 - Complexity assessment
 - Key implementation risks or considerations
 - Estimated confidence score for one-pass success. If confidence score is not 10/10, explain why and what it would take to make it a 10/10
+
+## Next Step Instruction
+> [!IMPORTANT]
+> **Plan Compliance Check**:
+> 1. Did you ask the user to review the plan?
+> 2. Did the user approve it?
+>
+> **IF APPROVED**, proceed to execution:
+> ```bash
+> @execute [path-to-plan-file]
+> ```
+>
+> **IF NOT APPROVED**, iterate on the plan until approved.

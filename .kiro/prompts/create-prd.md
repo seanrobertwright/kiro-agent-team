@@ -148,4 +148,12 @@ After creating the PRD:
 - Adapt section depth based on available details
 - For highly technical products, emphasize architecture and technical stack
 - For user-facing products, emphasize user stories and experience
-- This command contains the complete PRD template structure - no external references needed
+## Next Step Instruction
+> [!IMPORTANT]
+> **PRD Created?**
+> Now that requirements are defined, you must create a technical plan.
+>
+> Run the following command:
+> ```bash
+> @plan-feature [feature-name]
+> ```

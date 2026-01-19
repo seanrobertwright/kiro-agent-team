@@ -62,7 +62,7 @@ These are the essential workflows that form the foundation of systematic develop
 
 ---
 
-## 🔧 **Workflow 2: Feature Development Cycle**
+## 🔧 **Workflow 2: Feature Development Cycle (PIV Loop)**
 
 ### **When to Use**
 - Implementing any new feature or enhancement
@@ -71,89 +71,72 @@ These are the essential workflows that form the foundation of systematic develop
 
 ### **Step-by-Step Process**
 
-#### **Phase 1: Feature Planning**
-```bash
-@plan-feature "User Authentication System"
-```
-**What Happens:**
-- Project Manager analyzes feature requirements
-- Creates detailed implementation plan
-- Breaks down into granular tasks (30min-4hr each)
-- Assigns tasks to appropriate specialist agents
-- Establishes dependencies and timeline
+#### **Phase 1: Planning Focus**
 
-**Expected Output:**
-```
-📋 Feature Plan: User Authentication System
-- Architecture Decisions: JWT + refresh tokens
-- Task Breakdown: 8 tasks across 4 agents
-- Timeline: 2 weeks with parallel development
-- Dependencies: Database → Backend → Frontend → Testing
-- Quality Standards: 80% test coverage, security review
-```
+1. **Vibe & Brainstorm** (`@plan-vibe`)
+   - **Agent**: Project Manager (Lead) + Team
+   - **Action**: Collaborative open-ended discussion to discover goals, "vibe", and technical direction.
+   - **Outcome**: A shared vision and clear intent.
 
-#### **Phase 2: Systematic Implementation**
-```bash
-# Each assigned agent executes their tasks
-@execute
-```
-**What Happens:**
-- Database Specialist: Schema and migrations
-- Backend Engineer: API endpoints and services
-- Frontend Architect: UI components and state management
-- Security Specialist: Security review and validation
+2. **Define Requirements** (`@create-prd`)
+   - **Agent**: Project Manager
+   - **Action**: Formalize the vision into a Product Requirements Document (PRD).
+   - **Outcome**: `PRD.md` with explicit scope and user stories.
 
-**Agent Coordination:**
-- Clear handoff protocols between agents
-- Regular progress updates through Project Manager
-- Issue escalation and resolution procedures
-- Quality checkpoints at each phase
+3. **Plan Implementation** (`@plan-feature`)
+   - **Agent**: Project Manager
+   - **Action**: Create a detailed technical implementation plan based on the PRD.
+   - **Outcome**: `.kiro/features/[feature].md` with step-by-step tasks.
 
-#### **Phase 3: Quality Assurance**
-```bash
-@code-review
-```
-**What Happens:**
-- Test Orchestrator performs comprehensive review
-- Security, performance, and code quality assessment
-- Test coverage and quality gate validation
-- Deployment readiness evaluation
+4. **User Review (GATE)**
+   - **Agent**: User (Reviewer)
+   - **Action**: User reviews the plan. **STOP** here until approved.
+   - **Outcome**: Approval to proceed.
 
-**Expected Output:**
-```
-🔍 Code Review Results: APPROVED
-- Security: ✅ No vulnerabilities found
-- Performance: ✅ All benchmarks met
-- Code Quality: ✅ Meets project standards
-- Test Coverage: ✅ 87% (exceeds 80% target)
-- Recommendation: READY FOR DEPLOYMENT
-```
+#### **Phase 2: Execution Focus**
 
-#### **Phase 4: Implementation Documentation**
-```bash
-@execution-report
-```
-**What Happens:**
-- Test Orchestrator documents implementation details
-- Captures what was built vs. what was planned
-- Records challenges overcome and solutions applied
-- Identifies lessons learned and process improvements
+5. **Execute Plan** (`@execute`)
+   - **Agent**: Specialist Agent (e.g., Backend Engineer, Frontend Architect)
+   - **Action**: Implement the code following the confirmed plan.
+   - **Outcome**: Implemented feature.
 
-#### **Phase 5: Process Improvement**
-```bash
-@system-review [plan-file] [execution-report]
-```
-**What Happens:**
-- Development Logger analyzes implementation effectiveness
-- Compares actual vs. planned outcomes
-- Identifies process optimization opportunities
-- Updates workflows and agent coordination patterns
+#### **Phase 3: Verification & Improvement Focus**
+
+6. **Code Review** (`@code-review`)
+   - **Agent**: Test Orchestrator
+   - **Action**: Objective review of code quality, security, and standards.
+   - **Outcome**: Pass/Fail + Issues list.
+
+7. **Fix Issues** (`@implement-fix`)
+   - **Agent**: Specialist Agent (Active Agent)
+   - **Action**: Resolve issues found in code review.
+   - **Outcome**: Clean code ready for re-review.
+
+8. **Execution Report** (`@execution-report`)
+   - **Agent**: Specialist Agent (Active Agent)
+   - **Action**: Reflect on the implementation process, challenges, and divergences.
+   - **Outcome**: `execution-report.md`.
+
+9. **System Review** (`@system-review`)
+   - **Agent**: Development Logger
+   - **Action**: Analyze the process (Plan vs Execution) to find systemic improvements.
+   - **Outcome**: `system-review.md` with "System Improvement Actions".
+
+10. **Implement System Changes** (`@implement-system-changes`)
+    - **Agent**: Project Manager
+    - **Action**: Apply the improvements to `.kiro/` docs, prompts, or rules.
+    - **Outcome**: Evolved agent system.
+
+11. **Commit & Log** (`@commit`)
+    - **Agent**: Development Logger (Log) / Project Manager (Commit)
+    - **Action**: Commit changes and update the DevLog.
+    - **Outcome**: Secured progress.
 
 ### **Success Criteria**
 - ✅ Feature implemented according to plan
 - ✅ All quality gates passed
-- ✅ Comprehensive documentation generated
-- ✅ Process improvements identified and applied
+- ✅ System improved based on learning
+- ✅ Process fully documented
 
 ---
 

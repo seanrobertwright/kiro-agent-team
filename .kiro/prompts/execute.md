@@ -99,3 +99,13 @@ Provide summary:
 - If you need to deviate from the plan, explain why
 - If tests fail, fix implementation until they pass
 - Don't skip validation steps
+
+## Next Step Instruction
+> [!IMPORTANT]
+> **Implementation Complete?**
+> You must now verify the quality of the implementation.
+>
+> Run the following command:
+> ```bash
+> @code-review
+> ```
