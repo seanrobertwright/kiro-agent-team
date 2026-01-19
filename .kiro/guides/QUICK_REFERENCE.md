@@ -14,6 +14,7 @@
 ### 🔧 Specialized Workflows
 ```bash
 @create-prd [feature]     # Product requirements doc (Project Manager)
+@commit                  # Generate commit message and commit changes (All Agents)
 @rca [issue-id]          # Root cause analysis (Security Specialist)
 @implement-fix [issue-id] # Fix implementation (Security Specialist)
 @system-review [plan] [report] # Process improvement (Development Logger)

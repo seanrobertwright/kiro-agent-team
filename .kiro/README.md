@@ -20,6 +20,7 @@ Welcome to the most comprehensive development team system ever created for Kiro-
 @plan-feature "User Authentication"
 # Follow the generated plan with assigned agents
 @code-review
+@commit                  # Generate commit message and commit changes
 # Deploy with confidence
 ```
 

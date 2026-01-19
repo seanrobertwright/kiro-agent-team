@@ -12,7 +12,7 @@ This guide demonstrates how to leverage our 9-agent team with integrated prompt 
 | **Test Orchestrator** | `@code-review`, `@execution-report`, `@code-review-hackathon` | Quality assurance, project evaluation |
 | **Development Logger** | `@system-review` | Process improvement, workflow analysis |
 | **Security Specialist** | `@rca`, `@implement-fix` | Security incident analysis and resolution |
-| **All Agents** | `@execute` | Systematic task implementation |
+| **All Agents** | `@execute`, `@commit` | Systematic task implementation, committing changes |
 
 ## Core Development Workflows
 
