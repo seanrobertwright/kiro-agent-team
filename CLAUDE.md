@@ -15,12 +15,13 @@ Guidance for Claude Code when working with React 19 applications.
 
 ## Critical Rules (MUST FOLLOW)
 
-1. **TypeScript**: Strict mode, NEVER use `any`, explicit return types
-2. **Validation**: Use Zod for ALL external data (APIs, forms, URLs)
-3. **Testing**: MINIMUM 80% coverage, co-locate in `__tests__/`
-4. **Components**: MAX 200 lines, handle ALL states (loading/error/empty/success)
-5. **Documentation**: JSDoc for ALL exports, `@fileoverview` in each file
-6. **Commits**: Semantic format (feat:, fix:, docs:, refactor:, test:)
+1.  **TypeScript**: Strict mode, NEVER use `any`, explicit return types
+2.  **Validation**: Use Zod for ALL external data (APIs, forms, URLs)
+3.  **Testing**: MINIMUM 80% coverage, co-locate in `__tests__/`
+4.  **Components**: MAX 200 lines, handle ALL states (loading/error/empty/success)
+5.  **Documentation**: JSDoc for ALL exports, `@fileoverview` in each file
+6.  **Commits**: Semantic format (feat:, fix:, docs:, refactor:, test:)
+7.  **STATE PROTOCOL**: You **MUST** read `.kiro/TEAM_STATE.md` on activation and **MUST** update it before handoff.
 
 ## React 19 Essentials
 

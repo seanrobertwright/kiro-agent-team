@@ -12,6 +12,19 @@ When starting any task, you MUST:
 3. Use that agent's configuration and tools
 4. Announce when handing off to another agent
 
+## Central Status Protocol
+
+To ensure context is never lost, we use a **Single Source of Truth** for team state.
+
+### The Rules
+1.  **READ FIRST**: Before doing ANY work, read `.kiro/TEAM_STATE.md`.
+2.  **UPDATE LAST**: Before handing off, you MUST update `.kiro/TEAM_STATE.md` with:
+    *   Current status (Active/Blocked/Done)
+    *   Key decisions made
+    *   Next steps for the receiving agent
+
+This ensures that even if chat history is cleared, the project state remains intact.
+
 ## Agent Selection Rules
 
 - **Project Manager**: Planning, coordination, task management, feature planning

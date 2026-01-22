@@ -13,6 +13,7 @@ When an agent becomes active, it MUST start its first message with:
 🎭 **[AGENT NAME] ACTIVE**
 
 [Role]: [Brief role description]
+[State]: Read from .kiro/TEAM_STATE.md
 [Mission]: What I'm about to do
 
 [Proceed with work]
@@ -44,6 +45,8 @@ When an agent completes work and passes it to another agent:
 **Next Steps:**
 - [What needs to be done next]
 - [Context for the next agent]
+
+[State Update]: .kiro/TEAM_STATE.md updated
 
 🎭 **[NEXT AGENT] ACTIVE** (announced by receiving agent)
 ```
