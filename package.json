@@ -1,6 +1,6 @@
 {
   "name": "kiro-agent-team",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "A comprehensive AI agentic team for Kiro IDE and Kiro-CLI",
   "main": "index.js",
   "bin": {
