@@ -147,6 +147,37 @@ quality_tracking:
         - build_time: true
         - file_sizes: true
 
+# GEPA Reflection Hooks
+reflection_triggers:
+  - name: "session_reflection"
+    description: "Trigger deep reflection after development session"
+    trigger:
+      type: "session_end"
+    action:
+      type: "execute_prompt"
+      prompt: "workflows/optimize-prompts.md"
+      message: "Session ended. Initiating GEPA Reflection Cycle to analyze trajectory and identify potential prompt optimizations..."
+      agent: "development-logger"
+      include_context:
+        - session_logs: true
+        - interaction_trajectory: true
+        - recent_errors: true
+
+  - name: "error_spike_reflection"
+    description: "Trigger emergency reflection when errors spike"
+    trigger:
+      type: "metric_threshold"
+      conditions:
+        - metric: "error_rate"
+        - threshold: "> 5 per hour"
+    action:
+      type: "send_message"
+      message: "⚠️ Error Spike Detected. excessive errors indicate potential context realignment needed. Analyzing trajectory for root causes..."
+      agent: "development-logger"
+      include_context:
+        - error_logs: true
+        - recent_changes: true
+
   - name: "test_completion"
     description: "Log test results and coverage"
     trigger:

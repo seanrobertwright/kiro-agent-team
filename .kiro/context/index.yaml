@@ -190,6 +190,23 @@ modules:
       - authentication
       - vulnerability fix
 
+  # Reflection (GEPA)
+  - id: reflection
+    path: core/reflection.md
+    keywords:
+      - reflection
+      - self-correction
+      - prompt optimization
+      - GEPA
+      - retrospective
+      - root cause
+    agents:
+      - development-logger
+    load_for_tasks:
+      - trajectory analysis
+      - error diagnosis
+      - prompt evolution
+
   # Performance
   - id: performance
     path: performance/performance.md
